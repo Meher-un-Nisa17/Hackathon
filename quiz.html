@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>
+  <div class="logo">
+    <img src="Depth 4, Frame 0.jpg" alt=""> Quiz Master
+  </div>
+
+  <div class="nav-container">
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="quizzes.html">Quizzes</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><img src="Depth 5, Frame 0.png" alt=""></li>
+      </ul>
+    </nav>
+    <div class="profile-icon" id="profileicon"></div>
+  </div>
+</header>
+ <main class="quiz-wrapper">
+    <section class="progress-section">
+        <p class="progress-label">Progress</p>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+       <p class="progress-info" id="progressInfo">Question 1 of 5</p>
+    </section>
+
+    <section class="timer-section">
+  <div class="time-box">
+    <div class="time-value">
+      <span class="time-digit" id="hours">00</span>
+    </div>
+    <div class="time-label">Hours</div>
+  </div>
+
+  <div class="time-box">
+    <div class="time-value">
+      <span class="time-digit" id="minutes">02</span>
+    </div>
+    <div class="time-label">Minutes</div>
+  </div>
+
+  <div class="time-box">
+    <div class="time-value">
+      <span class="time-digit" id="seconds">00</span>
+    </div>
+    <div class="time-label">Seconds</div>
+  </div>
+</section>
+
+    <section class="title-section">
+      <h1 id="quizTitle"></h1>
+    </section>
+
+    <section id="questionBox" class="question-section">
+  <ul class="options">
+    <li><button class="option-btn">Option 1</button></li>
+    <li><button class="option-btn">Option 2</button></li>
+    <li><button class="option-btn">Option 3</button></li>
+  </ul>
+</section>
+
+    <section class="quiz-nav">
+      <button id="prevBtn" disabled class="pev">Previous</button>
+      <button id="nextBtn" class="next">Next</button>
+      <button id="submitBtn" style="display:none;">Submit</button>
+    </section>
+  </main>
+
+  <script src="quiz.js"></script>
+</body>
+</html>

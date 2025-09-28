@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Quiz App</div>
+    <div class="nav-container">
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="quizzes.html">Quizzes</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </nav>
+      <div class="profile-icon" id="profileicon"></div>
+    </div>
+  </header>
+
+  <!-- Login Form -->
+  <section class="form-section">
+    <h2>Welcome back</h2>
+    <form id="loginForm">
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="password" id="password" placeholder="Password" required>
+      <a href="#" class="forgot-password">Forgot password?</a>
+      <button type="submit" class="btn" onclick="wiwindow.location.href = 'profile.html'">Log in</button>
+      <p class="form-footer">Don’t have an account? <a href="signup.html">Sign up</a></p>
+    </form>
+  </section>
+
+  <script src="login.js"></script>
+</body>
+</html>

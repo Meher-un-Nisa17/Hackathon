@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+  <div class="logo">
+    <img src="Depth 4, Frame 0.jpg" alt=""> Quiz Master
+  </div>
+
+  <div class="nav-container">
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="quizzes.html">Quizzes</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><img src="Depth 5, Frame 0.png" alt=""></li>
+      </ul>
+    </nav>
+    <div class="profile-icon" id="profileicon"></div>
+  </div>
+</header>
+  <main class="profile-container">
+    <!-- Profile Header -->
+    <div class="profile-header">
+      <div class="profile-avatar" id="profileAvatar">U</div>
+      <h2 id="userName">User Name</h2>
+      <p class="subtitle">Quiz Enthusiast</p>
+      <p class="joined">Joined  <span id="userJoined"></span></p>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs">
+        <ul>
+            <li><a href="#activity">Activity</a></li>
+            <li><a href="#profile">Profile</a></li>
+        </ul>
+    </div>
+     <section id="profile" class="profile-info">
+      <h3>Personal Information</h3>
+      <br>
+      <div class="info-grid">
+        <div>
+          <p>Name</p>
+          <p id="infoName" class="infon"></p>
+        </div>
+        <div>
+          <p>Email</p>
+          <p id="infoEmail" class="infon"></p>
+        </div>
+        <div class="bio-section">
+          <p>Bio</p>
+          <textarea id="userBio" placeholder="Write something about yourself..." class="infon"></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz History -->
+    <section id="activity" class="profile-activity">
+      <h3>Quiz History</h3>
+      <table class="quiz-history">
+        <thead>
+          <tr>
+            <th>Quiz Name</th>
+            <th>Score</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody id="quizHistory">
+          <!-- dynamically filled -->
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+
+  <script src="profile.js"></script>
+</body>
+</html>

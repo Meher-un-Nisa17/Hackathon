@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <div class="logo">Quiz App</div>
+    <div class="nav-container">
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="quizzes.html">Quizzes</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </nav>
+      <div class="profile-icon" id="profileicon"></div>
+    </div>
+  </header>
+  <main>
+     <div class="container">
+    <!-- Result Header -->
+     <h2 class="page-title">Quiz Result</h2>
+
+    <div class="status-percentage">
+  <div class="status">Quiz Completed</div>
+  <div class="progress-percentage" id="progressPercentage">0%</div>
+</div>
+
+
+    <!-- Progress Bar -->
+    <div class="progress-wrapper">
+      <div class="progress-container">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      </div>
+
+    <!-- Score Box -->
+    <div class="score-box">
+      <h2 class="scoreText">Score</h2>
+      <p id="scorestatement">3/5</p>
+    </div>
+
+    <!-- Statement -->
+    <div class="statement" id="userStatement"></div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+      <button class="review-btn" onclick="window.location.href='review.html' ">Review Answers</button>
+      <button class="take-btn" onclick="window.location.href='quizzes.html'">Take Another Quiz</button>
+    </div>
+  </div>
+
+  <script src="result.js"></script>
+  </main>
+</body>
+</html>
