@@ -895,4 +895,107 @@ textarea {
   color: white;
 }
 
+/* ============================================================
+   RESPONSIVE MEDIA QUERIES
+   ============================================================ */
+
+/* 1. Tablet & Small Desktop (Below 1024px) */
+@media (max-width: 1024px) {
+  .main, .features, .form-section, .profile-container, 
+  .quiz-select-container, .featured-quizzes, .all-quizzes h3, 
+  .quiz-card, .quiz-wrapper, .container {
+    width: 95%; /* Switch from fixed 960px to 95% of screen */
+    max-width: 100%;
+  }
+
+  header {
+    padding: 15px 20px; /* Reduce padding on smaller screens */
+  }
+}
+
+/* 2. Mobile Landscape & Tablets (Below 768px) */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+    position: relative; /* Fixed header is hard on small mobile */
+  }
+  
+  body {
+    padding-top: 20px;
+  }
+
+  .nav-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* Hero Section */
+  .main {
+    height: auto;
+    padding: 100px 20px;
+  }
+  
+  .main h1 {
+    font-size: 28px;
+  }
+
+  /* Info Grid (Profile Page) */
+  .info-grid {
+    grid-template-columns: 1fr; /* Stack from 2 columns to 1 */
+  }
+
+  /* Quiz Cards */
+  .quiz-card {
+    flex-direction: column; /* Image stacks on top of text */
+    text-align: center;
+  }
+
+  .quiz-card img.quiz-img {
+    width: 100%;
+    height: 200px;
+  }
+
+  /* Timer Section */
+  .timer-section {
+    flex-direction: column;
+    height: auto;
+  }
+  
+  .time-box {
+    width: 100%;
+  }
+}
+
+/* 3. Small Mobile (Below 480px) */
+@media (max-width: 480px) {
+  /* Forms */
+  form input, form .btn {
+    width: 100%; /* Force inputs to be full width */
+  }
+
+  /* Navigation Tabs */
+  .tabs ul, .category-tabs {
+    flex-wrap: wrap; /* Let tabs wrap if there are too many */
+    height: auto;
+  }
+
+  .question {
+    font-size: 22px;
+  }
+
+  .quiz-nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .quiz-nav button {
+    width: 100%;
+  }
+
+  /* Feature Cards */
+  .card {
+    width: 100%; /* Feature cards take full width */
+  }
+}
 
